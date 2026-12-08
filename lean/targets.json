@@ -9,5 +9,34 @@
   "harness_revision": "e23bd358a985e46c85333ec5d51cdba90b7c58e2",
   "repository": "lean4human/L4H-20261208-083850-5611-AlsinaiAhmedUnitDetourNumbers",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Characterize the graphs for which the lower and upper detour different-distance numbers both equal $1$ by proving the following test.\n\nFor each pair of distinct vertices $u,v$, start with $S_0=\\{u,v\\}$. In each round, keep the current set and simultaneously add each outside vertex $w$ for which some distinct $x,y$ in the current set satisfy $D(w,x)=D(w,y)$.\n\nProve that $\\mathrm{dd}_D(G)=\\mathrm{DD}_D(G)=1$ if and only if every starting pair yields all of $V(G)$ after $n$ rounds.",
+          "title": "Graphs with Both Detour Different-Distance Numbers Equal to One (Alsinai–Ahmed, Problem 4.4)",
+          "value": "Given the detour distance table, the test decides class membership by at most n rounds for each pair of vertices. A starting pair whose expansion stops in a proper subset produces a detour different-distance set of size at least two."
+        },
+        "zh": {
+          "statement": "用以下检验刻画绕行异距下数和上数都等于 $1$ 的图。\n\n对每对不同顶点 $u,v$，从 $S_0=\\{u,v\\}$ 出发。每一轮保留当前集合，并同时加入所有在当前集合内存在不同顶点 $x,y$ 满足 $D(w,x)=D(w,y)$ 的外部顶点 $w$。\n\n证明 $\\mathrm{dd}_D(G)=\\mathrm{DD}_D(G)=1$ 当且仅当从任意一对不同顶点出发，经过 $n$ 轮都得到整个 $V(G)$。",
+          "title": "绕行异距上下数均为 1 的图（Alsinai–Ahmed 第 4.4 题第一问）",
+          "value": "给定绕行距离表，对每对顶点至多扩张 n 轮即可判定该图是否属于所求图类。若某个初始顶点对的扩张停在真子集，该集合就是至少含两个顶点的绕行异距集合。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Ammar Alsinai",
+          "Hanan Ahmed"
+        ],
+        "locator": "§4, Problem 4.4, opening clause, printed p. 13 and PDF p. 13.",
+        "path": "README.md",
+        "prior_credit": "Alsinai and Ahmed posed the classification in Problem 4.4. Their Theorem 3.6 gives a sufficient condition, and §2 provides examples and special families. The finite pair-expansion test is the formulation supplied for this entry.",
+        "revision": "05799d5b024d95188a72660bb2c607e495f9a400",
+        "sha256": "33aa2c3828cd2bd2fb0bbadf1231d0a5e6cf3cb051121158b40fea0d445ee866"
+      },
+      "state": "preparing",
+      "target_digest": "48065768ca408b59ba663cdc3cdc60bc7956dedb26c822329ee196d4eea5027c"
+    }
+  }
 }
