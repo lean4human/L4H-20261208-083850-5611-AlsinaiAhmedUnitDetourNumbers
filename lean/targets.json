@@ -24,6 +24,30 @@
           "value": "给定绕行距离表，对每对顶点至多扩张 n 轮即可判定该图是否属于所求图类。若某个初始顶点对的扩张停在真子集，该集合就是至少含两个顶点的绕行异距集合。"
         }
       },
+      "review": {
+        "boundary_cases": "For a connected two-vertex graph each distinct seed pair is the whole vertex set and every singleton is an inclusion-maximal DDD set. In the three-vertex path the seed consisting of one endpoint and the middle vertex is fixed and proper, since the other endpoint sees distances two and one.",
+        "correspondence": {
+          "conclusion": "The submitted criterion accepts exactly the graphs in which iteration from every distinct vertex pair fills the vertex set in n rounds.",
+          "correspondence": "The two extrema are encoded by IsLeast and IsGreatest at one. Every DDD set containing the initial pair must contain each added tie witness. A proper stable expansion is itself a DDD set containing that pair.",
+          "definitions": "Definition 1.1 uses each observer outside a nonempty proper set and requires unequal longest simple path lengths to every distinct inside pair. Inclusion maximality ranges over all DDD supersets. The least and greatest cardinalities of the maximal sets are the two numbers.",
+          "hypotheses": "The Introduction fixes all graphs to be finite, simple, connected and of order n at least two. The finite vertex set is represented by Fintype V and decidable equality supports finset operations.",
+          "reviewer": "site-review-AdZGuAbtbgZ37y5InfOW3s52Ax3ekhwWiGSeCY5Uqhk",
+          "scope": "Ammar Alsinai and Hanan Ahmed posed the opening clause of Problem 4.4 on printed and PDF page 13 of arXiv:2611.26653v1. The authors' Theorem 3.6 supplies a sufficient condition. The finite pair-expansion criterion is the contribution for this entry. The paper's following clause about coincidence with geodesic different-distance sets is a separate classification.",
+          "source_statement": "The paper asks to characterize graphs with \\(\\mathrm{dd}_{D}(G)=\\mathrm{DD}_{D}(G)=1\\) in the opening clause of Problem 4.4."
+        },
+        "dependencies": "The population of walk lengths is nonempty by connectedness and bounded by finiteness of simple paths. The extremum and closure argument use only Mathlib's simple paths, finite subsets and standard order and cardinality facts.",
+        "domains": "The Introduction fixes all graphs to be finite, simple, connected and of order n at least two. The finite vertex set is represented by Fintype V and decidable equality supports finset operations.",
+        "evidence": {
+          "audit_sha256": "ff68501d8dec55a9170707f99725979044cbc268ef4b84a98452a6ed8eb18d00",
+          "owner_pull_request": 1,
+          "proposal_sha256": "a92db59d4df4d9c47e19a91054a553392c2c631300df8134aacc7eaa6131aa46"
+        },
+        "nonvacuity": "At order at least two there is a distinct pair and any singleton is a DDD set. Finiteness extends it to an inclusion-maximal DDD set, so the cardinality set is nonempty and the least and greatest assertions require the value one to be attained.",
+        "preparer": "site-publication-05799d5b024d95188a72660bb2c607e495f9a400",
+        "reviewer": "site-review-AdZGuAbtbgZ37y5InfOW3s52Ax3ekhwWiGSeCY5Uqhk",
+        "source_sha256": "33aa2c3828cd2bd2fb0bbadf1231d0a5e6cf3cb051121158b40fea0d445ee866",
+        "target_digest": "48065768ca408b59ba663cdc3cdc60bc7956dedb26c822329ee196d4eea5027c"
+      },
       "source": {
         "authors": [
           "Ammar Alsinai",
@@ -35,7 +59,7 @@
         "revision": "05799d5b024d95188a72660bb2c607e495f9a400",
         "sha256": "33aa2c3828cd2bd2fb0bbadf1231d0a5e6cf3cb051121158b40fea0d445ee866"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "48065768ca408b59ba663cdc3cdc60bc7956dedb26c822329ee196d4eea5027c"
     }
   }
