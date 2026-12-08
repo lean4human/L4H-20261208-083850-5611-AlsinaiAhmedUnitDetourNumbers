@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "For a connected two-vertex graph each distinct seed pair is the whole vertex set and every singleton is an inclusion-maximal DDD set. In the three-vertex path the seed consisting of one endpoint and the middle vertex is fixed and proper, since the other endpoint sees distances two and one.",
+      "clause": "graph-domain",
+      "conclusion": "The submitted criterion accepts exactly the graphs in which iteration from every distinct vertex pair fills the vertex set in n rounds.",
+      "definitions": "Definition 1.1 uses each observer outside a nonempty proper set and requires unequal longest simple path lengths to every distinct inside pair. Inclusion maximality ranges over all DDD supersets. The least and greatest cardinalities of the maximal sets are the two numbers.",
+      "dependencies": "The population of walk lengths is nonempty by connectedness and bounded by finiteness of simple paths. The extremum and closure argument use only Mathlib's simple paths, finite subsets and standard order and cardinality facts.",
+      "hypotheses": "The Introduction fixes all graphs to be finite, simple, connected and of order n at least two. The finite vertex set is represented by Fintype V and decidable equality supports finset operations.",
+      "nonvacuity": "At order at least two there is a distinct pair and any singleton is a DDD set. Finiteness extends it to an inclusion-maximal DDD set, so the cardinality set is nonempty and the least and greatest assertions require the value one to be attained.",
+      "quantifiers": "The proposition universally quantifies the finite vertex type and simple graph. The two implications give the connectedness and order hypotheses.",
+      "scope_and_credit": "Ammar Alsinai and Hanan Ahmed posed the opening clause of Problem 4.4 on printed and PDF page 13 of arXiv:2611.26653v1. The authors' Theorem 3.6 supplies a sufficient condition. The finite pair-expansion criterion is the contribution for this entry. The paper's following clause about coincidence with geodesic different-distance sets is a separate classification.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For a connected two-vertex graph each distinct seed pair is the whole vertex set and every singleton is an inclusion-maximal DDD set. In the three-vertex path the seed consisting of one endpoint and the middle vertex is fixed and proper, since the other endpoint sees distances two and one.",
+      "clause": "detour-distance",
+      "conclusion": "The submitted criterion accepts exactly the graphs in which iteration from every distinct vertex pair fills the vertex set in n rounds.",
+      "definitions": "Definition 1.1 uses each observer outside a nonempty proper set and requires unequal longest simple path lengths to every distinct inside pair. Inclusion maximality ranges over all DDD supersets. The least and greatest cardinalities of the maximal sets are the two numbers.",
+      "dependencies": "The population of walk lengths is nonempty by connectedness and bounded by finiteness of simple paths. The extremum and closure argument use only Mathlib's simple paths, finite subsets and standard order and cardinality facts.",
+      "hypotheses": "The Introduction fixes all graphs to be finite, simple, connected and of order n at least two. The finite vertex set is represented by Fintype V and decidable equality supports finset operations.",
+      "nonvacuity": "At order at least two there is a distinct pair and any singleton is a DDD set. Finiteness extends it to an inclusion-maximal DDD set, so the cardinality set is nonempty and the least and greatest assertions require the value one to be attained.",
+      "quantifiers": "Every walk admitted to the length set is a simple path by IsPath. On a finite connected graph the natural-number supremum is attained, and the empty walk gives zero on the diagonal.",
+      "scope_and_credit": "Ammar Alsinai and Hanan Ahmed posed the opening clause of Problem 4.4 on printed and PDF page 13 of arXiv:2611.26653v1. The authors' Theorem 3.6 supplies a sufficient condition. The finite pair-expansion criterion is the contribution for this entry. The paper's following clause about coincidence with geodesic different-distance sets is a separate classification.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For a connected two-vertex graph each distinct seed pair is the whole vertex set and every singleton is an inclusion-maximal DDD set. In the three-vertex path the seed consisting of one endpoint and the middle vertex is fixed and proper, since the other endpoint sees distances two and one.",
+      "clause": "ddd-set",
+      "conclusion": "The submitted criterion accepts exactly the graphs in which iteration from every distinct vertex pair fills the vertex set in n rounds.",
+      "definitions": "Definition 1.1 uses each observer outside a nonempty proper set and requires unequal longest simple path lengths to every distinct inside pair. Inclusion maximality ranges over all DDD supersets. The least and greatest cardinalities of the maximal sets are the two numbers.",
+      "dependencies": "The population of walk lengths is nonempty by connectedness and bounded by finiteness of simple paths. The extremum and closure argument use only Mathlib's simple paths, finite subsets and standard order and cardinality facts.",
+      "hypotheses": "The Introduction fixes all graphs to be finite, simple, connected and of order n at least two. The finite vertex set is represented by Fintype V and decidable equality supports finset operations.",
+      "nonvacuity": "At order at least two there is a distinct pair and any singleton is a DDD set. Finiteness extends it to an inclusion-maximal DDD set, so the cardinality set is nonempty and the least and greatest assertions require the value one to be attained.",
+      "quantifiers": "The rest of IsDDD quantifies every outside w and every distinct pair u and v inside S, and requires D(w,u) to differ from D(w,v).",
+      "scope_and_credit": "Ammar Alsinai and Hanan Ahmed posed the opening clause of Problem 4.4 on printed and PDF page 13 of arXiv:2611.26653v1. The authors' Theorem 3.6 supplies a sufficient condition. The finite pair-expansion criterion is the contribution for this entry. The paper's following clause about coincidence with geodesic different-distance sets is a separate classification.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For a connected two-vertex graph each distinct seed pair is the whole vertex set and every singleton is an inclusion-maximal DDD set. In the three-vertex path the seed consisting of one endpoint and the middle vertex is fixed and proper, since the other endpoint sees distances two and one.",
+      "clause": "maximal-orders",
+      "conclusion": "The submitted criterion accepts exactly the graphs in which iteration from every distinct vertex pair fills the vertex set in n rounds.",
+      "definitions": "Definition 1.1 uses each observer outside a nonempty proper set and requires unequal longest simple path lengths to every distinct inside pair. Inclusion maximality ranges over all DDD supersets. The least and greatest cardinalities of the maximal sets are the two numbers.",
+      "dependencies": "The population of walk lengths is nonempty by connectedness and bounded by finiteness of simple paths. The extremum and closure argument use only Mathlib's simple paths, finite subsets and standard order and cardinality facts.",
+      "hypotheses": "The Introduction fixes all graphs to be finite, simple, connected and of order n at least two. The finite vertex set is represented by Fintype V and decidable equality supports finset operations.",
+      "nonvacuity": "At order at least two there is a distinct pair and any singleton is a DDD set. Finiteness extends it to an inclusion-maximal DDD set, so the cardinality set is nonempty and the least and greatest assertions require the value one to be attained.",
+      "quantifiers": "Finset order is inclusion. Maximal ranges over all DDD supersets and maximalOrders takes their cardinalities. The least and greatest assertions both refer to this same set.",
+      "scope_and_credit": "Ammar Alsinai and Hanan Ahmed posed the opening clause of Problem 4.4 on printed and PDF page 13 of arXiv:2611.26653v1. The authors' Theorem 3.6 supplies a sufficient condition. The finite pair-expansion criterion is the contribution for this entry. The paper's following clause about coincidence with geodesic different-distance sets is a separate classification.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For a connected two-vertex graph each distinct seed pair is the whole vertex set and every singleton is an inclusion-maximal DDD set. In the three-vertex path the seed consisting of one endpoint and the middle vertex is fixed and proper, since the other endpoint sees distances two and one.",
+      "clause": "seed-and-expansion",
+      "conclusion": "The submitted criterion accepts exactly the graphs in which iteration from every distinct vertex pair fills the vertex set in n rounds.",
+      "definitions": "Definition 1.1 uses each observer outside a nonempty proper set and requires unequal longest simple path lengths to every distinct inside pair. Inclusion maximality ranges over all DDD supersets. The least and greatest cardinalities of the maximal sets are the two numbers.",
+      "dependencies": "The population of walk lengths is nonempty by connectedness and bounded by finiteness of simple paths. The extremum and closure argument use only Mathlib's simple paths, finite subsets and standard order and cardinality facts.",
+      "hypotheses": "The Introduction fixes all graphs to be finite, simple, connected and of order n at least two. The finite vertex set is represented by Fintype V and decidable equality supports finset operations.",
+      "nonvacuity": "At order at least two there is a distinct pair and any singleton is a DDD set. Finiteness extends it to an inclusion-maximal DDD set, so the cardinality set is nonempty and the least and greatest assertions require the value one to be attained.",
+      "quantifiers": "The seed is {u,v}. Each update filters the full vertex set against the current set, then unions the result with the current set. Witnessed vertices already present have no effect on this union.",
+      "scope_and_credit": "Ammar Alsinai and Hanan Ahmed posed the opening clause of Problem 4.4 on printed and PDF page 13 of arXiv:2611.26653v1. The authors' Theorem 3.6 supplies a sufficient condition. The finite pair-expansion criterion is the contribution for this entry. The paper's following clause about coincidence with geodesic different-distance sets is a separate classification.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For a connected two-vertex graph each distinct seed pair is the whole vertex set and every singleton is an inclusion-maximal DDD set. In the three-vertex path the seed consisting of one endpoint and the middle vertex is fixed and proper, since the other endpoint sees distances two and one.",
+      "clause": "classification",
+      "conclusion": "The submitted criterion accepts exactly the graphs in which iteration from every distinct vertex pair fills the vertex set in n rounds.",
+      "definitions": "Definition 1.1 uses each observer outside a nonempty proper set and requires unequal longest simple path lengths to every distinct inside pair. Inclusion maximality ranges over all DDD supersets. The least and greatest cardinalities of the maximal sets are the two numbers.",
+      "dependencies": "The population of walk lengths is nonempty by connectedness and bounded by finiteness of simple paths. The extremum and closure argument use only Mathlib's simple paths, finite subsets and standard order and cardinality facts.",
+      "hypotheses": "The Introduction fixes all graphs to be finite, simple, connected and of order n at least two. The finite vertex set is represented by Fintype V and decidable equality supports finset operations.",
+      "nonvacuity": "At order at least two there is a distinct pair and any singleton is a DDD set. Finiteness extends it to an inclusion-maximal DDD set, so the cardinality set is nonempty and the least and greatest assertions require the value one to be attained.",
+      "quantifiers": "The equivalence combines the two attained unit extrema with the requirement for all distinct initial pairs. Inflationary iteration on a set of n vertices is stable by round n.",
+      "scope_and_credit": "Ammar Alsinai and Hanan Ahmed posed the opening clause of Problem 4.4 on printed and PDF page 13 of arXiv:2611.26653v1. The authors' Theorem 3.6 supplies a sufficient condition. The finite pair-expansion criterion is the contribution for this entry. The paper's following clause about coincidence with geodesic different-distance sets is a separate classification.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "a92db59d4df4d9c47e19a91054a553392c2c631300df8134aacc7eaa6131aa46",
+  "repository": "lean4human/L4H-20261208-083850-5611-AlsinaiAhmedUnitDetourNumbers",
+  "reviewer_operation": "site-review-AdZGuAbtbgZ37y5InfOW3s52Ax3ekhwWiGSeCY5Uqhk",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Problem 4.4 first asks for a classification and leaves the form of the criterion open. The frozen manuscript fixes a vertex-pair algorithm using only the detour distance table on the full domain of the paper. Each step preserves membership in any DDD superset of the seed. A proper fixed point is a DDD set of order at least two, and either a growing round or stability occurs at each step. Finiteness guarantees a fixed point by round n and lets every DDD set extend to an inclusion-maximal one. The existence of a singleton DDD set and the absence of DDD sets of order at least two are equivalent to both attained extrema being one. This gives both directions on every graph in scope. The geodesic-coincidence clause is separate.",
+  "source_digest": "33aa2c3828cd2bd2fb0bbadf1231d0a5e6cf3cb051121158b40fea0d445ee866",
+  "target_id": "proposition"
+}

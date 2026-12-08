@@ -1,0 +1,106 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Let $G$ be a finite connected simple graph of order $n\\ge 2$.",
+      "id": "graph-domain",
+      "lean_fragment": "G.Connected → 2 ≤ Fintype.card V →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "the detour distance $D(u,v)$ is the greatest edge length of a simple $u$–$v$ path",
+      "id": "detour-distance",
+      "lean_fragment": "sSup (UnitDetour.pathLengths G x y)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "A detour different-distance set is a nonempty proper subset $S$ of $V(G)$",
+      "id": "ddd-set",
+      "lean_fragment": "S.Nonempty ∧ S ≠ Finset.univ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "It is maximal if no detour different-distance set strictly contains it.",
+      "id": "maximal-orders",
+      "lean_fragment": "Maximal (UnitDetour.IsDDD G) S ∧ S.card = k",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "In each round, keep the current set and simultaneously add each outside vertex $w$ for which some distinct $x,y$ in the current set satisfy $D(w,x)=D(w,y)$.",
+      "id": "seed-and-expansion",
+      "lean_fragment": "∃ u ∈ S, ∃ v ∈ S, u ≠ v ∧ D w u = D w v",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Prove that $\\mathrm{dd}_D(G)=\\mathrm{DD}_D(G)=1$ if and only if every starting pair yields all of $V(G)$ after $n$ rounds.",
+      "id": "classification",
+      "lean_fragment": "UnitDetour.expandPair (UnitDetour.distance G) u v (Fintype.card V) = Finset.univ",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-05799d5b024d95188a72660bb2c607e495f9a400",
+  "reading": {
+    "en": {
+      "contribution": "Given a detour distance table, test all distinct pairs by simultaneous expansion. A pair whose expansion stabilizes in a proper subset supplies a DDD set of size at least two.",
+      "credit": "Ammar Alsinai and Hanan Ahmed posed the opening clause of Problem 4.4 on printed and PDF page 13 of arXiv:2611.26653v1. The authors' Theorem 3.6 supplies a sufficient condition. The finite pair-expansion criterion is the contribution for this entry. The paper's following clause about coincidence with geodesic different-distance sets is a separate classification.",
+      "motivation": "This classification tests when all inclusion-maximal detour different-distance sets are singletons.",
+      "statement": "Characterize the graphs for which the lower and upper detour different-distance numbers both equal $1$ by proving the following test.\n\nFor each pair of distinct vertices $u,v$, start with $S_0=\\{u,v\\}$. In each round, keep the current set and simultaneously add each outside vertex $w$ for which some distinct $x,y$ in the current set satisfy $D(w,x)=D(w,y)$.\n\nProve that $\\mathrm{dd}_D(G)=\\mathrm{DD}_D(G)=1$ if and only if every starting pair yields all of $V(G)$ after $n$ rounds.",
+      "title": "Graphs with Both Detour Different-Distance Numbers Equal to One (Alsinai–Ahmed, Problem 4.4)"
+    },
+    "zh": {
+      "contribution": "给定绕行距离表，从各对不同顶点同时扩张。若其中一对扩张后稳定在真子集，该集合就是至少含两个顶点的绕行异距集合。",
+      "credit": "Ammar Alsinai 和 Hanan Ahmed 在 arXiv:2611.26653v1 第 13 页问题 4.4 的第一问提出该分类。原文定理 3.6 给出充分条件。本条给出顶点对扩张判据。",
+      "motivation": "刻画所有包含极大的绕行异距集合均为单点集的图。",
+      "statement": "用以下检验刻画绕行异距下数和上数都等于 $1$ 的图。\n\n对每对不同顶点 $u,v$，从 $S_0=\\{u,v\\}$ 出发。每一轮保留当前集合，并同时加入所有在当前集合内存在不同顶点 $x,y$ 满足 $D(w,x)=D(w,y)$ 的外部顶点 $w$。\n\n证明 $\\mathrm{dd}_D(G)=\\mathrm{DD}_D(G)=1$ 当且仅当从任意一对不同顶点出发，经过 $n$ 轮都得到整个 $V(G)$。",
+      "title": "绕行异距上下数均为 1 的图（Alsinai–Ahmed 第 4.4 题第一问）"
+    }
+  },
+  "repository": "lean4human/L4H-20261208-083850-5611-AlsinaiAhmedUnitDetourNumbers",
+  "review_scope": {
+    "boundary_cases": "For a connected two-vertex graph each distinct seed pair is the whole vertex set and every singleton is an inclusion-maximal DDD set. In the three-vertex path the seed consisting of one endpoint and the middle vertex is fixed and proper, since the other endpoint sees distances two and one.",
+    "correspondence": {
+      "conclusion": "The submitted criterion accepts exactly the graphs in which iteration from every distinct vertex pair fills the vertex set in n rounds.",
+      "correspondence": "The two extrema are encoded by IsLeast and IsGreatest at one. Every DDD set containing the initial pair must contain each added tie witness. A proper stable expansion is itself a DDD set containing that pair.",
+      "definitions": "Definition 1.1 uses each observer outside a nonempty proper set and requires unequal longest simple path lengths to every distinct inside pair. Inclusion maximality ranges over all DDD supersets. The least and greatest cardinalities of the maximal sets are the two numbers.",
+      "hypotheses": "The Introduction fixes all graphs to be finite, simple, connected and of order n at least two. The finite vertex set is represented by Fintype V and decidable equality supports finset operations.",
+      "reviewer": "site-review-AdZGuAbtbgZ37y5InfOW3s52Ax3ekhwWiGSeCY5Uqhk",
+      "scope": "Ammar Alsinai and Hanan Ahmed posed the opening clause of Problem 4.4 on printed and PDF page 13 of arXiv:2611.26653v1. The authors' Theorem 3.6 supplies a sufficient condition. The finite pair-expansion criterion is the contribution for this entry. The paper's following clause about coincidence with geodesic different-distance sets is a separate classification.",
+      "source_statement": "The paper asks to characterize graphs with \\(\\mathrm{dd}_{D}(G)=\\mathrm{DD}_{D}(G)=1\\) in the opening clause of Problem 4.4."
+    },
+    "dependencies": "The population of walk lengths is nonempty by connectedness and bounded by finiteness of simple paths. The extremum and closure argument use only Mathlib's simple paths, finite subsets and standard order and cardinality facts.",
+    "domains": "The Introduction fixes all graphs to be finite, simple, connected and of order n at least two. The finite vertex set is represented by Fintype V and decidable equality supports finset operations.",
+    "nonvacuity": "At order at least two there is a distinct pair and any singleton is a DDD set. Finiteness extends it to an inclusion-maximal DDD set, so the cardinality set is nonempty and the least and greatest assertions require the value one to be attained.",
+    "preparer": "site-publication-05799d5b024d95188a72660bb2c607e495f9a400",
+    "reviewer": "site-review-AdZGuAbtbgZ37y5InfOW3s52Ax3ekhwWiGSeCY5Uqhk",
+    "source_sha256": "33aa2c3828cd2bd2fb0bbadf1231d0a5e6cf3cb051121158b40fea0d445ee866",
+    "target_digest": "48065768ca408b59ba663cdc3cdc60bc7956dedb26c822329ee196d4eea5027c"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Ammar Alsinai",
+      "Hanan Ahmed"
+    ],
+    "locator": "§4, Problem 4.4, opening clause, printed p. 13 and PDF p. 13.",
+    "path": "README.md",
+    "prior_credit": "Alsinai and Ahmed posed the classification in Problem 4.4. Their Theorem 3.6 gives a sufficient condition, and §2 provides examples and special families. The finite pair-expansion test is the formulation supplied for this entry.",
+    "revision": "05799d5b024d95188a72660bb2c607e495f9a400",
+    "sha256": "33aa2c3828cd2bd2fb0bbadf1231d0a5e6cf3cb051121158b40fea0d445ee866"
+  },
+  "source_digest": "33aa2c3828cd2bd2fb0bbadf1231d0a5e6cf3cb051121158b40fea0d445ee866",
+  "sources": {
+    "README.md": {
+      "sha256": "33aa2c3828cd2bd2fb0bbadf1231d0a5e6cf3cb051121158b40fea0d445ee866"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\n/-- Edge lengths of simple paths with the given endpoints. -/\ndef UnitDetour.pathLengths {V : Type*} (G : SimpleGraph V) (x y : V) : Set ℕ :=\n  {k | ∃ p : G.Walk x y, p.IsPath ∧ p.length = k}\n\n/-- The greatest simple-path length on a finite connected graph. -/\nnoncomputable def UnitDetour.distance {V : Type*} (G : SimpleGraph V) (x y : V) : ℕ :=\n  sSup (UnitDetour.pathLengths G x y)\n\n/-- Every outside vertex distinguishes all distinct vertices in a nonempty proper set. -/\ndef UnitDetour.IsDDD {V : Type*} [Fintype V] (G : SimpleGraph V) (S : Finset V) : Prop :=\n  S.Nonempty ∧ S ≠ Finset.univ ∧\n    ∀ w ∉ S, ∀ u ∈ S, ∀ v ∈ S, u ≠ v →\n      UnitDetour.distance G w u ≠ UnitDetour.distance G w v\n\n/-- The lower and upper numbers are the least and greatest of these orders. -/\ndef UnitDetour.maximalOrders {V : Type*} [Fintype V] (G : SimpleGraph V) : Set ℕ :=\n  {k | ∃ S : Finset V, Maximal (UnitDetour.IsDDD G) S ∧ S.card = k}\n\n/-- Retain the current vertices and add every vertex that ties a pair in the set.\nThe matrix argument allows this step to be computed from a table of distances. -/\ndef UnitDetour.addTiedVertices {V : Type*} [Fintype V] [DecidableEq V]\n    (D : V → V → ℕ) (S : Finset V) : Finset V :=\n  S ∪ Finset.univ.filter (fun w =>\n    ∃ u ∈ S, ∃ v ∈ S, u ≠ v ∧ D w u = D w v)\n\n/-- Start with the two selected vertices and take the specified number of rounds. -/\ndef UnitDetour.expandPair {V : Type*} [Fintype V] [DecidableEq V]\n    (D : V → V → ℕ) (u v : V) : ℕ → Finset V\n  | 0 => {u, v}\n  | k + 1 => UnitDetour.addTiedVertices D (UnitDetour.expandPair D u v k)\n\n/-- Problem 4.4, first clause, with an explicit finite test for membership in the class. -/\ndef wishpool_target_prop : Prop :=\n  ∀ (V : Type) [Fintype V] [DecidableEq V] (G : SimpleGraph V),\n    G.Connected → 2 ≤ Fintype.card V →\n    ((IsLeast (UnitDetour.maximalOrders G) 1 ∧ IsGreatest (UnitDetour.maximalOrders G) 1) ↔\n      ∀ u v : V, u ≠ v →\n        UnitDetour.expandPair (UnitDetour.distance G) u v (Fintype.card V) = Finset.univ)\n",
+    "state": "preparing",
+    "target_digest": "48065768ca408b59ba663cdc3cdc60bc7956dedb26c822329ee196d4eea5027c"
+  },
+  "target_id": "proposition"
+}
